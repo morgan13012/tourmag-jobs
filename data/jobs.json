@@ -3,6 +3,13 @@
   "total": 68,
   "offers": [
     {
+      "title": "INTERMEDES - Chef de produit Outdoor – Randonnée culturelle H/F - CDI - (Paris 10e)",
+      "link": "https://www.tourmag.com/classifieds/INTERMEDES-Chef-de-produit-Outdoor-Randonnee-culturelle-H-F-CDI-Paris-10e_pa268454.html",
+      "location": "Paris",
+      "description": "",
+      "pubDate": "30 Novembre"
+    },
+    {
       "title": "CARREFOUR VOYAGES - 2 Conseiller(e)s voyages H/F - CDI - (Strasbourg (67))",
       "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-2-Conseiller-e-s-voyages-H-F-CDI-Strasbourg-67_pa268546.html",
       "location": "67000 Strasbourg",
@@ -311,13 +318,6 @@
       "pubDate": "22 Octobre"
     },
     {
-      "title": "INTERMEDES - Chef de produit Outdoor – Randonnée culturelle H/F - CDI - (Paris 10e)",
-      "link": "https://www.tourmag.com/classifieds/INTERMEDES-Chef-de-produit-Outdoor-Randonnee-culturelle-H-F-CDI-Paris-10e_pa268454.html",
-      "location": "Paris",
-      "description": "",
-      "pubDate": "22 Octobre"
-    },
-    {
       "title": "NG TRAVEL - Commercial(e) – Agent(e) de réservation H/F - CDD - (Paris (75))",
       "link": "https://www.tourmag.com/classifieds/NG-TRAVEL-Commercial-e-Agent-e-de-reservation-H-F-CDD-Paris-75_pa268506.html",
       "location": "Paris",
@@ -479,5 +479,5 @@
       "pubDate": "11 Septembre"
     }
   ],
-  "scrapedAt": "2026-11-29T13:57:25.391Z"
+  "scrapedAt": "2026-11-29T21:37:22.043Z"
 }
