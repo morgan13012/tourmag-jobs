@@ -3,6 +3,13 @@
   "total": 69,
   "offers": [
     {
+      "title": "CARREFOUR VOYAGES - Conseiller voyages H/F - (Tourville la Rivière (76))",
+      "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Conseiller-voyages-H-F-Tourville-la-Riviere-76_pa268552.html",
+      "location": "76 410 Tourville-la-Rivière",
+      "description": "",
+      "pubDate": "1 Décembre"
+    },
+    {
       "title": "INTERMEDES - Chef de produit Outdoor – Randonnée culturelle H/F - CDI - (Paris 10e)",
       "link": "https://www.tourmag.com/classifieds/INTERMEDES-Chef-de-produit-Outdoor-Randonnee-culturelle-H-F-CDI-Paris-10e_pa268454.html",
       "location": "Paris",
@@ -209,13 +216,6 @@
       "title": "AMPLITUDES - Technico-commercial(e) Tourisme Groupes H/F - CDI - (Toulouse (31))",
       "link": "https://www.tourmag.com/classifieds/AMPLITUDES-Technico-commercial-e-Tourisme-Groupes-H-F-CDI-Toulouse-31_pa268527.html",
       "location": "Toulouse",
-      "description": "",
-      "pubDate": "16 Novembre"
-    },
-    {
-      "title": "ACTION-SEJOURS - Directeur(trice) d’exploitation des séjours et voyages pour enfants et adolescents H/F - CDI - (Paris 14e (Montparnasse))",
-      "link": "https://www.tourmag.com/classifieds/ACTION-SEJOURS-Directeur-trice-d-exploitation-des-sejours-et-voyages-pour-enfants-et-adolescents-H-F-CDI-Paris-14e_pa268524.html",
-      "location": "Paris",
       "description": "",
       "pubDate": "16 Novembre"
     },
@@ -486,5 +486,5 @@
       "pubDate": "11 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-01T07:29:41.142Z"
+  "scrapedAt": "2026-12-02T05:24:05.222Z"
 }
