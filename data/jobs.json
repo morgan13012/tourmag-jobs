@@ -1,7 +1,21 @@
 {
   "success": true,
-  "total": 69,
+  "total": 68,
   "offers": [
+    {
+      "title": "NG TRAVEL - Assistant(e) de production H/F - CDI - (Paris 2e)",
+      "link": "https://www.tourmag.com/classifieds/NG-TRAVEL-Assistant-e-de-production-H-F-CDI-Paris-2e_pa268554.html",
+      "location": "75002 Paris",
+      "description": "",
+      "pubDate": "2 Décembre"
+    },
+    {
+      "title": "NG TRAVEL - Assistant(e) technique Production - CDD - (Paris (75))",
+      "link": "https://www.tourmag.com/classifieds/NG-TRAVEL-Assistant-e-technique-Production-CDD-Paris-75_pa268553.html",
+      "location": "75002 Paris",
+      "description": "",
+      "pubDate": "2 Décembre"
+    },
     {
       "title": "CARREFOUR VOYAGES - Conseiller voyages H/F - (Tourville la Rivière (76))",
       "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Conseiller-voyages-H-F-Tourville-la-Riviere-76_pa268552.html",
@@ -283,13 +297,6 @@
       "pubDate": "3 Novembre"
     },
     {
-      "title": "NG TRAVEL - Assistant(e) de production H/F - CDI - (Paris 2e)",
-      "link": "https://www.tourmag.com/classifieds/NG-TRAVEL-Assistant-e-de-production-H-F-CDI-Paris-2e_pa268504.html",
-      "location": "Paris",
-      "description": "",
-      "pubDate": "28 Octobre"
-    },
-    {
       "title": "MSC CROISIERES ESPAGNE - Chargé de Développement Commercial / Outbound Sales Representative F/H - CDI - (Valence (Espagne))",
       "link": "https://www.tourmag.com/classifieds/MSC-CROISIERES-ESPAGNE-Charge-de-Developpement-Commercial -Outbound-Sales-Representative-F-H-CDI-Valence-Espagne_pa268512.html",
       "location": "Valence",
@@ -323,13 +330,6 @@
       "location": "La Rochelle",
       "description": "",
       "pubDate": "22 Octobre"
-    },
-    {
-      "title": "NG TRAVEL - Commercial(e) – Agent(e) de réservation H/F - CDD - (Paris (75))",
-      "link": "https://www.tourmag.com/classifieds/NG-TRAVEL-Commercial-e-Agent-e-de-reservation-H-F-CDD-Paris-75_pa268506.html",
-      "location": "Paris",
-      "description": "",
-      "pubDate": "21 Octobre"
     },
     {
       "title": "HRS - Assistant(e) Customer Experience Manager, Crew & Workforce Solutions (H/F/X) - Alternance - (Paris (75))",
@@ -458,13 +458,6 @@
       "pubDate": "24 Septembre"
     },
     {
-      "title": "ARTS & VIE - Commercial(e) Groupes H/F - CDI - (Paris 15e)",
-      "link": "https://www.tourmag.com/classifieds/ARTS-VIE-Commercial-e-Groupes-H-F-CDI-Paris-15e_pa268431.html",
-      "location": "Paris",
-      "description": "",
-      "pubDate": "21 Septembre"
-    },
-    {
       "title": "INTERMEDES - Chargé(e) des ventes Senior H/F - CDI - (Paris 6e)",
       "link": "https://www.tourmag.com/classifieds/INTERMEDES-Charge-e-des-ventes-Senior-H-F-CDI-Paris-6e_pa268429.html",
       "location": "Paris",
@@ -486,5 +479,5 @@
       "pubDate": "11 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-02T05:24:05.222Z"
+  "scrapedAt": "2026-12-03T06:17:05.494Z"
 }
