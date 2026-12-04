@@ -1,7 +1,14 @@
 {
   "success": true,
-  "total": 68,
+  "total": 69,
   "offers": [
+    {
+      "title": "VOTRE VOYAGE - Responsable du Service Pro – Billetterie & Développement Commercial B2B (H/F) - CDI - (Melun (77))",
+      "link": "https://www.tourmag.com/classifieds/VOTRE-VOYAGE-Responsable-du-Service-Pro-Billetterie-Developpement-Commercial-B2B-H-F-CDI-Melun-77_pa268559.html",
+      "location": "Melun 77000 Melun",
+      "description": "",
+      "pubDate": "NEW 23:00"
+    },
     {
       "title": "CARREFOUR VOYAGES - Conseiller voyages H/F - (Tourville la Rivière (76))",
       "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Conseiller-voyages-H-F-Tourville-la-Riviere-76_pa268552.html",
@@ -479,5 +486,5 @@
       "pubDate": "11 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-04T06:44:19.363Z"
+  "scrapedAt": "2026-12-04T15:40:17.606Z"
 }
