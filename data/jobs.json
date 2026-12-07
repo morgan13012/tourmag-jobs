@@ -1,7 +1,14 @@
 {
   "success": true,
-  "total": 69,
+  "total": 70,
   "offers": [
+    {
+      "title": "CROISIEUROPE - Conseiller commercial voyages B2B & B2C (H/F) - CDI - (Strasbourg, Nice et Lyon)",
+      "link": "https://www.tourmag.com/classifieds/CROISIEUROPE-Conseiller-commercial-voyages-B2B-B2C-H-F-CDI-Strasbourg-Nice-et-Lyon_pa268562.html",
+      "location": "Strasbourg, Nice, Lyon  Strasbourg, Nice, Lyon",
+      "description": "",
+      "pubDate": "NEW 23:30"
+    },
     {
       "title": "VOTRE VOYAGE - Responsable du Service Pro – Billetterie & Développement Commercial B2B (H/F) - CDI - (Melun (77))",
       "link": "https://www.tourmag.com/classifieds/VOTRE-VOYAGE-Responsable-du-Service-Pro-Billetterie-Developpement-Commercial-B2B-H-F-CDI-Melun-77_pa268559.html",
@@ -486,5 +493,5 @@
       "pubDate": "11 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-07T03:59:48.438Z"
+  "scrapedAt": "2026-12-07T16:40:01.664Z"
 }
