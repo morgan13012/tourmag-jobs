@@ -3,11 +3,18 @@
   "total": 70,
   "offers": [
     {
+      "title": "KEPLER TRAVEL - Commercial Groupes H/F - CDI - (Paris (75))",
+      "link": "https://www.tourmag.com/classifieds/KEPLER-TRAVEL-Commercial-Groupes-H-F-CDI-Paris-75_pa268563.html",
+      "location": "Paris 75017 Paris",
+      "description": "",
+      "pubDate": "NEW 09:00"
+    },
+    {
       "title": "CROISIEUROPE - Conseiller commercial voyages B2B & B2C (H/F) - CDI - (Strasbourg, Nice et Lyon)",
       "link": "https://www.tourmag.com/classifieds/CROISIEUROPE-Conseiller-commercial-voyages-B2B-B2C-H-F-CDI-Strasbourg-Nice-et-Lyon_pa268562.html",
       "location": "Strasbourg, Nice, Lyon  Strasbourg, Nice, Lyon",
       "description": "",
-      "pubDate": "NEW 23:30"
+      "pubDate": "7 Décembre"
     },
     {
       "title": "VOTRE VOYAGE - Responsable du Service Pro – Billetterie & Développement Commercial B2B (H/F) - CDI - (Melun (77))",
@@ -451,13 +458,6 @@
       "pubDate": "2 Octobre"
     },
     {
-      "title": "A VENDRE CAUSE DEPART A LA RETRAITE - Agence de voyages avec bail basée à Paris 17e",
-      "link": "https://www.tourmag.com/classifieds/A-VENDRE-CAUSE-DEPART-A-LA-RETRAITE-Agence-de-voyages-avec-bail-basee-a-Paris-17e_pa268417.html",
-      "location": "Paris",
-      "description": "",
-      "pubDate": "24 Septembre"
-    },
-    {
       "title": "MONDELIOS - Responsable d'agence de voyages H/F - CDI - (Versailles (78))",
       "link": "https://www.tourmag.com/classifieds/MONDELIOS-Responsable-d-agence-de-voyages-H-F-CDI-Versailles-78_pa268444.html",
       "location": "Versailles",
@@ -493,5 +493,5 @@
       "pubDate": "11 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-07T16:40:01.664Z"
+  "scrapedAt": "2026-12-08T05:31:52.921Z"
 }
