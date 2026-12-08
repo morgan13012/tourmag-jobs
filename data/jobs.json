@@ -1,48 +1,69 @@
 {
   "success": true,
-  "total": 70,
+  "total": 69,
   "offers": [
-    {
-      "title": "KEPLER TRAVEL - Commercial Groupes H/F - CDI - (Paris (75))",
-      "link": "https://www.tourmag.com/classifieds/KEPLER-TRAVEL-Commercial-Groupes-H-F-CDI-Paris-75_pa268563.html",
-      "location": "Paris 75017 Paris",
-      "description": "",
-      "pubDate": "NEW 09:00"
-    },
     {
       "title": "CROISIEUROPE - Conseiller commercial voyages B2B & B2C (H/F) - CDI - (Strasbourg, Nice et Lyon)",
       "link": "https://www.tourmag.com/classifieds/CROISIEUROPE-Conseiller-commercial-voyages-B2B-B2C-H-F-CDI-Strasbourg-Nice-et-Lyon_pa268562.html",
       "location": "Strasbourg, Nice, Lyon  Strasbourg, Nice, Lyon",
       "description": "",
-      "pubDate": "7 Décembre"
-    },
-    {
-      "title": "VOTRE VOYAGE - Responsable du Service Pro – Billetterie & Développement Commercial B2B (H/F) - CDI - (Melun (77))",
-      "link": "https://www.tourmag.com/classifieds/VOTRE-VOYAGE-Responsable-du-Service-Pro-Billetterie-Developpement-Commercial-B2B-H-F-CDI-Melun-77_pa268559.html",
-      "location": "Melun 77000 Melun",
-      "description": "",
-      "pubDate": "4 Décembre"
+      "pubDate": "NEW 23:30"
     },
     {
       "title": "CARREFOUR VOYAGES - Conseiller voyages H/F - (Tourville la Rivière (76))",
       "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Conseiller-voyages-H-F-Tourville-la-Riviere-76_pa268552.html",
       "location": "76 410 Tourville-la-Rivière",
       "description": "",
-      "pubDate": "3 Décembre"
+      "pubDate": "NEW 23:30"
     },
     {
       "title": "CARREFOUR VOYAGES - 2 Conseiller(e)s voyages H/F - CDI - (Strasbourg (67))",
       "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-2-Conseiller-e-s-voyages-H-F-CDI-Strasbourg-67_pa268546.html",
       "location": "67000 Strasbourg",
       "description": "",
-      "pubDate": "3 Décembre"
+      "pubDate": "NEW 23:30"
+    },
+    {
+      "title": "VOTRE VOYAGE - Responsable du Service Pro – Billetterie & Développement Commercial B2B (H/F) - CDI - (Melun (77))",
+      "link": "https://www.tourmag.com/classifieds/VOTRE-VOYAGE-Responsable-du-Service-Pro-Billetterie-Developpement-Commercial-B2B-H-F-CDI-Melun-77_pa268559.html",
+      "location": "Melun 77000 Melun",
+      "description": "",
+      "pubDate": "NEW 23:00"
     },
     {
       "title": "CATLANTE CATAMARANS - Conseiller(e) Voyages expérimenté(e) - CDI - (Saint-Cloud (92))",
       "link": "https://www.tourmag.com/classifieds/CATLANTE-CATAMARANS-Conseiller-e-Voyages-experimente-e-CDI-Saint-Cloud-92_pa268545.html",
       "location": "Saint-Cloud 92210 Saint-Cloud",
       "description": "",
-      "pubDate": "3 Décembre"
+      "pubDate": "NEW 23:00"
+    },
+    {
+      "title": "KEPLER TRAVEL - Commercial Groupes H/F - CDI - (Paris (75))",
+      "link": "https://www.tourmag.com/classifieds/KEPLER-TRAVEL-Commercial-Groupes-H-F-CDI-Paris-75_pa268563.html",
+      "location": "Paris 75017 Paris",
+      "description": "",
+      "pubDate": "NEW 20:00"
+    },
+    {
+      "title": "TERRES D'AVENTURE - Gestionnaire transport aérien H/F - Stage - (Paris (75))",
+      "link": "https://www.tourmag.com/classifieds/TERRES-D-AVENTURE-Gestionnaire-transport-aerien-H-F-Stage-Paris-75_pa268566.html",
+      "location": "Paris 75000 Paris",
+      "description": "",
+      "pubDate": "NEW 12:14"
+    },
+    {
+      "title": "GROUPE KUONI FRANCE - Assistant(e) Chef de Produits Junior F/H - Stage - (Saint-Ouen (93))",
+      "link": "https://www.tourmag.com/classifieds/GROUPE-KUONI-FRANCE-Assistant-e-Chef-de-Produits-Junior-F-H-Stage-Saint-Ouen-93_pa268565.html",
+      "location": "Saint-Ouen 93400 Saint-Ouen",
+      "description": "",
+      "pubDate": "NEW 11:57"
+    },
+    {
+      "title": "LE GROUPE SALAUN - Conseiller voyages H/F - CDD - (Cannes (06))",
+      "link": "https://www.tourmag.com/classifieds/LE-GROUPE-SALAUN-Conseiller-voyages-H-F-CDD-Cannes-06_pa268547.html",
+      "location": "06400 Cannes",
+      "description": "",
+      "pubDate": "NEW 00:00"
     },
     {
       "title": "NAUTIL - Responsable d'agence à Lille - CDI - (Marcq-en-Barœul (59))",
@@ -122,20 +143,6 @@
       "pubDate": "2 Décembre"
     },
     {
-      "title": "INTERMEDES - Chef de produit Outdoor – Randonnée culturelle H/F - CDI - (Paris 10e)",
-      "link": "https://www.tourmag.com/classifieds/INTERMEDES-Chef-de-produit-Outdoor-Randonnee-culturelle-H-F-CDI-Paris-10e_pa268454.html",
-      "location": "Paris",
-      "description": "",
-      "pubDate": "30 Novembre"
-    },
-    {
-      "title": "LE GROUPE SALAUN - Conseiller voyages H/F - CDD - (Cannes (06))",
-      "link": "https://www.tourmag.com/classifieds/LE-GROUPE-SALAUN-Conseiller-voyages-H-F-CDD-Cannes-06_pa268547.html",
-      "location": "06400 Cannes",
-      "description": "",
-      "pubDate": "30 Novembre"
-    },
-    {
       "title": "LE GROUPE SALAUN - Animateur/Coordinateur de Réseau Secteur Sud-Est H/F - CDI - (Marseille (13001))",
       "link": "https://www.tourmag.com/classifieds/LE-GROUPE-SALAUN-Animateur-Coordinateur-de-Reseau-Secteur-Sud-Est-H-F-CDI-Marseille-13001_pa268497.html",
       "location": "Marseille",
@@ -190,13 +197,6 @@
       "location": "Carhaix-Plouguer",
       "description": "",
       "pubDate": "26 Novembre"
-    },
-    {
-      "title": "BELLE ALLURE - Assistant(e) production & opérations voyages vélo et randonnée - Stage - (Meylan (38))",
-      "link": "https://www.tourmag.com/classifieds/BELLE-ALLURE-Assistant-e-production-operations-voyages-velo-et-randonnee-Stage-Meylan-38_pa268542.html",
-      "location": "Meylan 38240 Meylan, Foix",
-      "description": "",
-      "pubDate": "19 Novembre"
     },
     {
       "title": "DECATHLON TRAVEL - Chargé.e de développement Partenariats/Business Developer - Stage - (Annecy)",
@@ -472,13 +472,6 @@
       "pubDate": "24 Septembre"
     },
     {
-      "title": "INTERMEDES - Chargé(e) des ventes Senior H/F - CDI - (Paris 6e)",
-      "link": "https://www.tourmag.com/classifieds/INTERMEDES-Charge-e-des-ventes-Senior-H-F-CDI-Paris-6e_pa268429.html",
-      "location": "Paris",
-      "description": "",
-      "pubDate": "17 Septembre"
-    },
-    {
       "title": "ULTRAMARINA - Conseiller Voyage spécialiste de la Plongée sous-marine H/F - CDI - (Paris 9e)",
       "link": "https://www.tourmag.com/classifieds/ULTRAMARINA-Conseiller-Voyage-specialiste-de-la-Plongee-sous-marine-H-F-CDI-Paris-9e_pa268423.html",
       "location": "Paris",
@@ -493,5 +486,5 @@
       "pubDate": "11 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-08T05:31:52.921Z"
+  "scrapedAt": "2026-12-08T17:41:44.916Z"
 }
