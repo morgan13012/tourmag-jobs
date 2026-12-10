@@ -1,34 +1,34 @@
 {
   "success": true,
-  "total": 73,
+  "total": 72,
   "offers": [
     {
       "title": "VOYAGES RIVE GAUCHE - Conseiller(ère) Voyages - CDI - (Enghien-les-Bains (95))",
       "link": "https://www.tourmag.com/classifieds/VOYAGES-RIVE-GAUCHE-Conseiller-ere-Voyages-CDI-Enghien-les-Bains-95_pa268568.html",
       "location": "Enghien-les-Bains 95880 Enghien-les-Bains",
       "description": "",
-      "pubDate": "NEW 23:30"
+      "pubDate": "9 Décembre"
     },
     {
       "title": "VOYAGES RIVE GAUCHE – MC PLUS - Commercial(e) Groupes Tourisme - CDI - (Versailles, Paris ou Les Pavillons-sous-Bois)",
       "link": "https://www.tourmag.com/classifieds/VOYAGES-RIVE-GAUCHE-MC-PLUS-Commercial-e-Groupes-Tourisme-CDI-Versailles-Paris-ou-Les-Pavillons-sous-Bois_pa268567.html",
       "location": "Versailles  Versailles, Paris, Les Pavillons-sous-bois",
       "description": "",
-      "pubDate": "NEW 23:30"
+      "pubDate": "9 Décembre"
     },
     {
       "title": "LE GROUPE SALAUN - Conseiller voyages H/F - CDI - (Argentan (61))",
       "link": "https://www.tourmag.com/classifieds/LE-GROUPE-SALAUN-Conseiller-voyages-H-F-CDI-Argentan-61_pa268573.html",
       "location": "Argentan 61200 Argentan",
       "description": "",
-      "pubDate": "NEW 23:00"
+      "pubDate": "9 Décembre"
     },
     {
       "title": "CFA VOYAGES - Assistant Chef de Produit Voyages H/F - Stage - (Paris (75))",
       "link": "https://www.tourmag.com/classifieds/CFA-VOYAGES-Assistant-Chef-de-Produit-Voyages-H-F-Stage-Paris-75_pa268572.html",
       "location": "Paris 75013 Paris",
       "description": "",
-      "pubDate": "NEW 11:12"
+      "pubDate": "9 Décembre"
     },
     {
       "title": "CROISIEUROPE - Conseiller commercial voyages B2B & B2C (H/F) - CDI - (Strasbourg, Nice et Lyon)",
@@ -505,14 +505,7 @@
       "location": "Paris",
       "description": "",
       "pubDate": "11 Septembre"
-    },
-    {
-      "title": "REFLETS D'AILLEURS - Forfaitiste Groupes Europe et Ameriques H/F - CDD - (Vincennes (94) ou Wasquehal (59))",
-      "link": "https://www.tourmag.com/classifieds/REFLETS-D-AILLEURS-Forfaitiste-Groupes-Europe-et-Ameriques-H-F-CDD-Vincennes-94-ou-Wasquehal-59_pa268421.html",
-      "location": "Vincennes, Wasquehal",
-      "description": "",
-      "pubDate": "11 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-09T18:41:17.540Z"
+  "scrapedAt": "2026-12-10T08:03:21.164Z"
 }
