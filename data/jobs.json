@@ -1,6 +1,6 @@
 {
   "success": true,
-  "total": 72,
+  "total": 71,
   "offers": [
     {
       "title": "VOYAGES RIVE GAUCHE - Conseiller(ère) Voyages - CDI - (Enghien-les-Bains (95))",
@@ -498,14 +498,7 @@
       "location": "Aix-en-Provence",
       "description": "",
       "pubDate": "24 Septembre"
-    },
-    {
-      "title": "ULTRAMARINA - Conseiller Voyage spécialiste de la Plongée sous-marine H/F - CDI - (Paris 9e)",
-      "link": "https://www.tourmag.com/classifieds/ULTRAMARINA-Conseiller-Voyage-specialiste-de-la-Plongee-sous-marine-H-F-CDI-Paris-9e_pa268423.html",
-      "location": "Paris",
-      "description": "",
-      "pubDate": "11 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-10T08:03:21.164Z"
+  "scrapedAt": "2026-12-11T02:19:47.710Z"
 }
