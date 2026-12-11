@@ -1,6 +1,6 @@
 {
   "success": true,
-  "total": 71,
+  "total": 70,
   "offers": [
     {
       "title": "VOYAGES RIVE GAUCHE - Conseiller(ère) Voyages - CDI - (Enghien-les-Bains (95))",
@@ -202,13 +202,6 @@
       "title": "LE GROUPE SALAUN - Conseiller voyages expérimenté H/F - CDI  - (Mantes-la-Jolie (78))",
       "link": "https://www.tourmag.com/classifieds/LE-GROUPE-SALAUN-Conseiller-voyages-experimente-H-F-CDI-Mantes-la-Jolie-78_pa268472.html",
       "location": "Mantes-la-Jolie",
-      "description": "",
-      "pubDate": "26 Novembre"
-    },
-    {
-      "title": "LE GROUPE SALAUN - Conseiller voyages H/F - CDD - (Rennes (35))",
-      "link": "https://www.tourmag.com/classifieds/LE-GROUPE-SALAUN-Conseiller-voyages-H-F-CDD-Rennes-35_pa268470.html",
-      "location": "Rennes",
       "description": "",
       "pubDate": "26 Novembre"
     },
@@ -500,5 +493,5 @@
       "pubDate": "24 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-11T02:19:47.710Z"
+  "scrapedAt": "2026-12-11T21:42:43.527Z"
 }
