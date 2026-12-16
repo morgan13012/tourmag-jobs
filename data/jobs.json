@@ -3,6 +3,13 @@
   "total": 70,
   "offers": [
     {
+      "title": "CARREFOUR VOYAGES - Responsable d'agence H/F - CDI - (Antibes (06))",
+      "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Responsable-d-agence-H-F-CDI-Antibes-06_pa268356.html",
+      "location": "Antibes",
+      "description": "",
+      "pubDate": "15 Décembre"
+    },
+    {
       "title": "VOYAGES RIVE GAUCHE - Conseiller(ère) Voyages - CDI - (Enghien-les-Bains (95))",
       "link": "https://www.tourmag.com/classifieds/VOYAGES-RIVE-GAUCHE-Conseiller-ere-Voyages-CDI-Enghien-les-Bains-95_pa268568.html",
       "location": "Enghien-les-Bains 95880 Enghien-les-Bains",
@@ -146,13 +153,6 @@
       "title": "CARREFOUR VOYAGES - Conseiller voyages H/F - (Villabé (91))",
       "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Conseiller-voyages-H-F-Villabe-91_pa268459.html",
       "location": "Villabé",
-      "description": "",
-      "pubDate": "3 Décembre"
-    },
-    {
-      "title": "CARREFOUR VOYAGES - Responsable d'agence H/F - CDI - (Antibes (06))",
-      "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Responsable-d-agence-H-F-CDI-Antibes-06_pa268356.html",
-      "location": "Antibes",
       "description": "",
       "pubDate": "3 Décembre"
     },
@@ -493,5 +493,5 @@
       "pubDate": "24 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-15T06:08:12.822Z"
+  "scrapedAt": "2026-12-16T02:48:13.115Z"
 }
