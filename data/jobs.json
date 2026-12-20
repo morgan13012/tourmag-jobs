@@ -1,6 +1,6 @@
 {
   "success": true,
-  "total": 70,
+  "total": 69,
   "offers": [
     {
       "title": "CARREFOUR VOYAGES - Responsable d'agence H/F - CDI - (Antibes (06))",
@@ -465,13 +465,6 @@
       "pubDate": "5 Octobre"
     },
     {
-      "title": "FUN & FLY - Conseiller.ère forfaitiste voyages glisse Kitesurf/Wingfoil/Windsurf H/F - CDI - (Toulouse (31))",
-      "link": "https://www.tourmag.com/classifieds/FUN-FLY-Conseiller-ere-forfaitiste-voyages-glisse-Kitesurf-Wingfoil-Windsurf-H-F-CDI-Toulouse-31_pa268433.html",
-      "location": "Toulouse",
-      "description": "",
-      "pubDate": "4 Octobre"
-    },
-    {
       "title": "L'AGENCE EXUMA BUSINESS TRAVEL - Conseillèr(e) voyages d'affaires/Billettiste Senior H/F (VIP & Luxury) - CDI - (Paris 8e)",
       "link": "https://www.tourmag.com/classifieds/L-AGENCE-EXUMA-BUSINESS-TRAVEL-Conseiller-e-voyages-d-affaires-Billettiste-Senior-H-F-VIP-Luxury-CDI-Paris-8e_pa268445.html",
       "location": "Paris",
@@ -493,5 +486,5 @@
       "pubDate": "24 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-20T19:50:53.973Z"
+  "scrapedAt": "2026-12-20T23:03:36.488Z"
 }
