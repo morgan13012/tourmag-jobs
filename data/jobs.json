@@ -3,6 +3,13 @@
   "total": 69,
   "offers": [
     {
+      "title": "FITOUR VOYAGES - Responsable de point de vente H/F - CDI - (Brive-La-Gaillarde (19))",
+      "link": "https://www.tourmag.com/classifieds/FITOUR-VOYAGES-Responsable-de-point-de-vente-H-F-CDI-Brive-La-Gaillarde-19_pa268597.html",
+      "location": "Brive-La-Gaillarde 19100 Brive-La-Gaillarde",
+      "description": "",
+      "pubDate": "NEW 11:00"
+    },
+    {
       "title": "CARREFOUR VOYAGES - Responsable d'agence H/F - CDI - (Antibes (06))",
       "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Responsable-d-agence-H-F-CDI-Antibes-06_pa268356.html",
       "location": "Antibes",
@@ -325,13 +332,6 @@
       "pubDate": "4 Novembre"
     },
     {
-      "title": "GROUPE SALAÜN - Conseiller voyages H/F - CDD - (Guingamp (22))",
-      "link": "https://www.tourmag.com/classifieds/GROUPE-SALAUN-Conseiller-voyages-H-F-CDD-Guingamp-22_pa268520.html",
-      "location": "Guingamp 22 Guingamp",
-      "description": "",
-      "pubDate": "3 Novembre"
-    },
-    {
       "title": "GROUPE SALAÜN - Conseiller voyages H/F - CDD - (Paimpol (22))",
       "link": "https://www.tourmag.com/classifieds/GROUPE-SALAUN-Conseiller-voyages-H-F-CDD-Paimpol-22_pa268519.html",
       "location": "Paimpol 22 Paimpol",
@@ -486,5 +486,5 @@
       "pubDate": "24 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-20T23:03:36.488Z"
+  "scrapedAt": "2026-12-21T12:35:44.342Z"
 }
