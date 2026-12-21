@@ -3,6 +3,20 @@
   "total": 69,
   "offers": [
     {
+      "title": "MAGIC EVASION - Technicien Groupes (H/F) - CDI - (Lyon (69))",
+      "link": "https://www.tourmag.com/classifieds/MAGIC-EVASION-Technicien-Groupes-H-F-CDI-Lyon-69_pa268601.html",
+      "location": "Lyon 69005 Lyon",
+      "description": "",
+      "pubDate": "NEW 15:02"
+    },
+    {
+      "title": "E.LECLERC VOYAGES - Responsable d'agence de Voyages H/F - CDI - (Saint-Médard-en-Jalles (33))",
+      "link": "https://www.tourmag.com/classifieds/E-LECLERC-VOYAGES-Responsable-d-agence-de-Voyages-H-F-CDI-Saint-Medard-en-Jalles-33_pa268600.html",
+      "location": "Saint-Médard-en-Jalles 33160 Saint-Médard-en-Jalles",
+      "description": "",
+      "pubDate": "NEW 12:02"
+    },
+    {
       "title": "FITOUR VOYAGES - Responsable de point de vente H/F - CDI - (Brive-La-Gaillarde (19))",
       "link": "https://www.tourmag.com/classifieds/FITOUR-VOYAGES-Responsable-de-point-de-vente-H-F-CDI-Brive-La-Gaillarde-19_pa268597.html",
       "location": "Brive-La-Gaillarde 19100 Brive-La-Gaillarde",
@@ -262,20 +276,6 @@
       "pubDate": "16 Novembre"
     },
     {
-      "title": "AMPLITUDES - Conseiller(e) Voyages spécialiste Afrique - CDI - (Paris (75))",
-      "link": "https://www.tourmag.com/classifieds/AMPLITUDES-Conseiller-e-Voyages-specialiste-Afrique-CDI-Paris-75_pa268529.html",
-      "location": "75002 Paris",
-      "description": "",
-      "pubDate": "16 Novembre"
-    },
-    {
-      "title": "AMPLITUDES - Conseiller voyages expert Business Travel H/F - CDI - (Toulouse (31))",
-      "link": "https://www.tourmag.com/classifieds/AMPLITUDES-Conseiller-voyages-expert-Business-Travel-H-F-CDI-Toulouse-31_pa268528.html",
-      "location": "31000 Toulouse",
-      "description": "",
-      "pubDate": "16 Novembre"
-    },
-    {
       "title": "AMPLITUDES - Technico-commercial(e) Tourisme Groupes H/F - CDI - (Toulouse (31))",
       "link": "https://www.tourmag.com/classifieds/AMPLITUDES-Technico-commercial-e-Tourisme-Groupes-H-F-CDI-Toulouse-31_pa268527.html",
       "location": "Toulouse",
@@ -486,5 +486,5 @@
       "pubDate": "24 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-21T12:35:44.342Z"
+  "scrapedAt": "2026-12-21T21:26:38.944Z"
 }
