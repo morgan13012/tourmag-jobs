@@ -1,27 +1,27 @@
 {
   "success": true,
-  "total": 69,
+  "total": 68,
   "offers": [
     {
       "title": "MAGIC EVASION - Technicien Groupes (H/F) - CDI - (Lyon (69))",
       "link": "https://www.tourmag.com/classifieds/MAGIC-EVASION-Technicien-Groupes-H-F-CDI-Lyon-69_pa268601.html",
       "location": "Lyon 69005 Lyon",
       "description": "",
-      "pubDate": "NEW 15:02"
+      "pubDate": "21 Décembre"
     },
     {
       "title": "E.LECLERC VOYAGES - Responsable d'agence de Voyages H/F - CDI - (Saint-Médard-en-Jalles (33))",
       "link": "https://www.tourmag.com/classifieds/E-LECLERC-VOYAGES-Responsable-d-agence-de-Voyages-H-F-CDI-Saint-Medard-en-Jalles-33_pa268600.html",
       "location": "Saint-Médard-en-Jalles 33160 Saint-Médard-en-Jalles",
       "description": "",
-      "pubDate": "NEW 12:02"
+      "pubDate": "21 Décembre"
     },
     {
       "title": "FITOUR VOYAGES - Responsable de point de vente H/F - CDI - (Brive-La-Gaillarde (19))",
       "link": "https://www.tourmag.com/classifieds/FITOUR-VOYAGES-Responsable-de-point-de-vente-H-F-CDI-Brive-La-Gaillarde-19_pa268597.html",
       "location": "Brive-La-Gaillarde 19100 Brive-La-Gaillarde",
       "description": "",
-      "pubDate": "NEW 11:00"
+      "pubDate": "21 Décembre"
     },
     {
       "title": "CARREFOUR VOYAGES - Responsable d'agence H/F - CDI - (Antibes (06))",
@@ -451,13 +451,6 @@
       "pubDate": "7 Octobre"
     },
     {
-      "title": "TIME TOURS - Technicien(ne) Groupes Back Office confirmé(e) H/F - CDI - (Clichy (92))",
-      "link": "https://www.tourmag.com/classifieds/TIME-TOURS-Technicien-ne-Groupes-Back-Office-confirme-e-H-F-CDI-Clichy-92_pa268435.html",
-      "location": "Clichy",
-      "description": "",
-      "pubDate": "7 Octobre"
-    },
-    {
       "title": "E-LECLERC VOYAGES - Responsable d'agence H/F - CDI - (Montayral (47))",
       "link": "https://www.tourmag.com/classifieds/E-LECLERC-VOYAGES-Responsable-d-agence-H-F-CDI-Montayral-47_pa268462.html",
       "location": "Montayral",
@@ -486,5 +479,5 @@
       "pubDate": "24 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-21T21:26:38.944Z"
+  "scrapedAt": "2026-12-22T03:00:32.529Z"
 }
