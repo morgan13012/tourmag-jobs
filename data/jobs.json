@@ -1,6 +1,6 @@
 {
   "success": true,
-  "total": 67,
+  "total": 65,
   "offers": [
     {
       "title": "MAGIC EVASION - Technicien Groupes (H/F) - CDI - (Lyon (69))",
@@ -456,21 +456,7 @@
       "location": "Montayral",
       "description": "",
       "pubDate": "5 Octobre"
-    },
-    {
-      "title": "L'AGENCE EXUMA BUSINESS TRAVEL - Conseillèr(e) voyages d'affaires/Billettiste Senior H/F (VIP & Luxury) - CDI - (Paris 8e)",
-      "link": "https://www.tourmag.com/classifieds/L-AGENCE-EXUMA-BUSINESS-TRAVEL-Conseiller-e-voyages-d-affaires-Billettiste-Senior-H-F-VIP-Luxury-CDI-Paris-8e_pa268445.html",
-      "location": "Paris",
-      "description": "",
-      "pubDate": "2 Octobre"
-    },
-    {
-      "title": "MONDELIOS - Responsable d'agence de voyages H/F - CDI - (Versailles (78))",
-      "link": "https://www.tourmag.com/classifieds/MONDELIOS-Responsable-d-agence-de-voyages-H-F-CDI-Versailles-78_pa268444.html",
-      "location": "Versailles",
-      "description": "",
-      "pubDate": "24 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-23T18:55:17.335Z"
+  "scrapedAt": "2026-12-23T23:39:01.367Z"
 }
