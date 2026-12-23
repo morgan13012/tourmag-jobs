@@ -1,6 +1,6 @@
 {
   "success": true,
-  "total": 68,
+  "total": 67,
   "offers": [
     {
       "title": "MAGIC EVASION - Technicien Groupes (H/F) - CDI - (Lyon (69))",
@@ -470,14 +470,7 @@
       "location": "Versailles",
       "description": "",
       "pubDate": "24 Septembre"
-    },
-    {
-      "title": "IMAGINE TRAVEL - Chargé(e) de Développement & Support Commercial - CDI - (Près d'Aix-en-Porvence (13))",
-      "link": "https://www.tourmag.com/classifieds/IMAGINE-TRAVEL-Charge-e-de-Developpement-Support-Commercial-CDI-Pres-d-Aix-en-Porvence-13_pa268443.html",
-      "location": "Aix-en-Provence",
-      "description": "",
-      "pubDate": "24 Septembre"
     }
   ],
-  "scrapedAt": "2026-12-22T19:48:27.234Z"
+  "scrapedAt": "2026-12-23T00:09:35.327Z"
 }
