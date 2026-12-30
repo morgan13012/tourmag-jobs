@@ -1,7 +1,28 @@
 {
   "success": true,
-  "total": 65,
+  "total": 67,
   "offers": [
+    {
+      "title": "CARREFOUR VOYAGES - Responsable d'agence H/F - CDI - (Wasquehal (59))",
+      "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Responsable-d-agence-H-F-CDI-Wasquehal-59_pa268607.html",
+      "location": "59290 Wasquehal",
+      "description": "",
+      "pubDate": "NEW 23:30"
+    },
+    {
+      "title": "CARREFOUR VOYAGES - Responsable d'agence H/F - CDI - (Antibes (06))",
+      "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Responsable-d-agence-H-F-CDI-Antibes-06_pa268356.html",
+      "location": "Antibes",
+      "description": "",
+      "pubDate": "NEW 23:30"
+    },
+    {
+      "title": "CARREFOUR VOYAGES - Conseiller voyages H/F - CDI - (Vitrolles (13))",
+      "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Conseiller-voyages-H-F-CDI-Vitrolles-13_pa268608.html",
+      "location": "13127 Vitrolles",
+      "description": "",
+      "pubDate": "NEW 00:00"
+    },
     {
       "title": "MAGIC EVASION - Technicien Groupes (H/F) - CDI - (Lyon (69))",
       "link": "https://www.tourmag.com/classifieds/MAGIC-EVASION-Technicien-Groupes-H-F-CDI-Lyon-69_pa268601.html",
@@ -22,13 +43,6 @@
       "location": "Brive-La-Gaillarde 19100 Brive-La-Gaillarde",
       "description": "",
       "pubDate": "21 Décembre"
-    },
-    {
-      "title": "CARREFOUR VOYAGES - Responsable d'agence H/F - CDI - (Antibes (06))",
-      "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Responsable-d-agence-H-F-CDI-Antibes-06_pa268356.html",
-      "location": "Antibes",
-      "description": "",
-      "pubDate": "15 Décembre"
     },
     {
       "title": "VOYAGES RIVE GAUCHE - Conseiller(ère) Voyages - CDI - (Enghien-les-Bains (95))",
@@ -458,5 +472,5 @@
       "pubDate": "5 Octobre"
     }
   ],
-  "scrapedAt": "2026-12-30T12:33:16.133Z"
+  "scrapedAt": "2026-12-30T20:02:40.270Z"
 }
