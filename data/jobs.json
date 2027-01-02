@@ -1,6 +1,6 @@
 {
   "success": true,
-  "total": 67,
+  "total": 65,
   "offers": [
     {
       "title": "CARREFOUR VOYAGES - Responsable d'agence H/F - CDI - (Wasquehal (59))",
@@ -181,13 +181,6 @@
       "title": "CARREFOUR VOYAGES - Conseiller voyages H/F - CDI - (Vannes (56))",
       "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Conseiller-voyages-H-F-CDI-Vannes-56_pa268555.html",
       "location": "56000 Vannes",
-      "description": "",
-      "pubDate": "3 Décembre 2026"
-    },
-    {
-      "title": "CARREFOUR VOYAGES - Conseiller voyages H/F - (Villabé (91))",
-      "link": "https://www.tourmag.com/classifieds/CARREFOUR-VOYAGES-Conseiller-voyages-H-F-Villabe-91_pa268459.html",
-      "location": "Villabé",
       "description": "",
       "pubDate": "3 Décembre 2026"
     },
@@ -463,14 +456,7 @@
       "location": "",
       "description": "",
       "pubDate": "7 Octobre 2026"
-    },
-    {
-      "title": "E-LECLERC VOYAGES - Responsable d'agence H/F - CDI - (Montayral (47))",
-      "link": "https://www.tourmag.com/classifieds/E-LECLERC-VOYAGES-Responsable-d-agence-H-F-CDI-Montayral-47_pa268462.html",
-      "location": "Montayral",
-      "description": "",
-      "pubDate": "5 Octobre 2026"
     }
   ],
-  "scrapedAt": "2027-01-01T21:09:10.383Z"
+  "scrapedAt": "2027-01-02T02:25:27.208Z"
 }
